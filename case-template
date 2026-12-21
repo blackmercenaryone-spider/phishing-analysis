@@ -1,0 +1,37 @@
+# Case 001 — [Short descriptive title]
+
+**Source:** Personal inbox  
+**Date reviewed:** [YYYY-MM-DD]  
+**Verdict:** [Likely phishing / Suspicious but inconclusive / Likely legitimate]  
+**Confidence:** [Low / Medium / High]
+
+## What the email asked me to do
+
+The message claimed to be from [organization] and asked me to [action].
+It used [deadline, promised benefit, or other pretext] to encourage a response.
+
+## Evidence I reviewed
+
+| Observation | Why it mattered |
+|---|---|
+| [Specific detail visible in the email] | [How it supported or weakened my conclusion] |
+| [Second independent observation] | [What it added to the assessment] |
+
+## Assessment
+
+I assessed this as [verdict] because [strongest evidence].
+The likely objective was [inference and why].
+I could not verify [remaining uncertainty].
+
+## Response
+
+**Action I took:** [What you actually did.]
+**What I would recommend in a workplace:** [What you would report or escalate, and why.]
+
+## Evidence
+
+[View the redacted email screenshot](evidence/redacted-email.png)
+
+## Takeaway
+
+[One check or decision you would carry into your next investigation.]
